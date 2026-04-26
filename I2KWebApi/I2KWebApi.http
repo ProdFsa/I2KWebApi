@@ -1,0 +1,6 @@
+@I2KWebApi_HostAddress = http://localhost:5156
+
+GET {{I2KWebApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

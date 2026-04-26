@@ -1,0 +1,55 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36518.9 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "I2KWebApi", "I2KWebApi\I2KWebApi.csproj", "{09C32A65-75C4-4BFB-AD4D-BB43AA316D4A}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "I2KCommon", "I2KCommon\I2KCommon.csproj", "{48D6A289-D84D-4A54-8576-E67A6B04F267}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "I2KDatabase", "I2KDatabase\I2KDatabase.csproj", "{62A5B1D0-EA76-4894-A232-416D2AC6F326}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "I2KDatabase.Scripts", "I2KDatabase.Scripts\I2KDatabase.Scripts.csproj", "{5918C098-E02F-48F8-8F6C-FA80DBA15C78}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "I2KEntities", "I2KEntities\I2KEntities.csproj", "{299E136D-FA7A-4F95-940D-5C208DB403FF}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "I2KServices", "I2KServices\I2KServices.csproj", "{F709CE63-88CF-4958-8B10-7E23F9C407A3}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{09C32A65-75C4-4BFB-AD4D-BB43AA316D4A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{09C32A65-75C4-4BFB-AD4D-BB43AA316D4A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{09C32A65-75C4-4BFB-AD4D-BB43AA316D4A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{09C32A65-75C4-4BFB-AD4D-BB43AA316D4A}.Release|Any CPU.Build.0 = Release|Any CPU
+		{48D6A289-D84D-4A54-8576-E67A6B04F267}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{48D6A289-D84D-4A54-8576-E67A6B04F267}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{48D6A289-D84D-4A54-8576-E67A6B04F267}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{48D6A289-D84D-4A54-8576-E67A6B04F267}.Release|Any CPU.Build.0 = Release|Any CPU
+		{62A5B1D0-EA76-4894-A232-416D2AC6F326}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{62A5B1D0-EA76-4894-A232-416D2AC6F326}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{62A5B1D0-EA76-4894-A232-416D2AC6F326}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{62A5B1D0-EA76-4894-A232-416D2AC6F326}.Release|Any CPU.Build.0 = Release|Any CPU
+		{5918C098-E02F-48F8-8F6C-FA80DBA15C78}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5918C098-E02F-48F8-8F6C-FA80DBA15C78}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5918C098-E02F-48F8-8F6C-FA80DBA15C78}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5918C098-E02F-48F8-8F6C-FA80DBA15C78}.Release|Any CPU.Build.0 = Release|Any CPU
+		{299E136D-FA7A-4F95-940D-5C208DB403FF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{299E136D-FA7A-4F95-940D-5C208DB403FF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{299E136D-FA7A-4F95-940D-5C208DB403FF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{299E136D-FA7A-4F95-940D-5C208DB403FF}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F709CE63-88CF-4958-8B10-7E23F9C407A3}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F709CE63-88CF-4958-8B10-7E23F9C407A3}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F709CE63-88CF-4958-8B10-7E23F9C407A3}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F709CE63-88CF-4958-8B10-7E23F9C407A3}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {88B8BF5A-BFC7-4C85-BFF9-08793A503467}
+	EndGlobalSection
+EndGlobal
